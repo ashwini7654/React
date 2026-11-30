@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread in array Literal</title>
+    <script>
+        let arr1 = [10, 20, 30];
+        let arr2 = arr1; // Shallow copy
+        document.write(`Before push - Array 1: ${arr1}<br>`);
+        document.write(`Before push - Array 2: ${arr2}<br>`);
+        arr1.push(40);
+        // After push, both arrays will reflect the change since they reference the same array
+        document.write(`Array 2: ${arr2}<br>`);
+        document.write(`Array 1: ${arr1}<br>`);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
