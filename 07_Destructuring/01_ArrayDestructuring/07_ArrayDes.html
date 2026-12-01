@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destructuring Array</title>
+    <script>
+      let person = [21, "Amit", 45000, ["Btech", "Mtech", "Phd"]];
+      let [age, name, salary, degree] = person;
+      document.write(`${age},${name},${salary},${degree},${degree[0]}`);
+      // Output: 21,Amit,45000,Btech
+      // Explanation: The array has four elements, so all four variables will be assigned values. The variable 'degree' will be assigned the array ["Btech", "Mtech", "Phd"], and we can access its first element using degree[0].
+    </script>
+  </head>
+  <body></body>
+</html>
