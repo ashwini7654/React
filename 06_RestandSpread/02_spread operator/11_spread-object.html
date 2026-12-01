@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Copying Object Using Spread</title>
+    <script>
+      let person1 = { age: 23, name: "Praveen" };
+      let address = { city: "Bhopal", locality: "Indrapuri" };
+      let person_addr = { ...person1, ...address }; // Deep Copy
+      document.write(`${person_addr.age},${person_addr.name}<br>`);
+      document.write(`${person_addr.city},${person_addr.locality}<br>`);
+      document.write(`${person_addr.name},${person_addr.age},${person_addr.locality},${person_addr.city}<br>`);
+    </script>
+  </head>
+  <body></body>
+</html>
