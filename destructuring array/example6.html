@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destructuring Array</title>
+    <script>
+      let person = [21, "Amit", 45000, ["Btech", "Mtech", "Phd"]];
+      let [age, name, salary, [deg1, deg2, deg3]] = person;
+      document.write(`${age},${name},${salary},${deg1},${deg2},${deg3}`);
+    </script>
+  </head>
+  <body></body>
+</html>
