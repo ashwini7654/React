@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destructuring Object</title>
+    <script>
+      let person = { age: 21, name: "Amit", salary: 45000 };
+      let { age, name, salary } = person;
+      document.write(`${age},${name},${salary}`);
+      //its new way to access the object properties using destructuring.
+      document.write("<br>");
+      document.write(`Age: ${person.age}, Name: ${person.name}, Salary: ${person.salary}`);
+      //its old way to access the object properties. we can also use destructuring to access the object properties.
+    </script>
+  </head>
+  <body></body>
+</html>
