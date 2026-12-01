@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Destructuring Array</title>
+    <script>
+      let person = [21, "Amit", 45000.0, "JavaScript", "React"];
+      let [age, name, salary,...course] = person;
+      document.write(`${age},${name},${salary},${course}`);
+      document.write("<br>");
+      document.write(`type of course: ${typeof course}<br>`);
+      document.write(`type of age: ${typeof age}`);
+      document.write("<br>");
+      document.write(` ${Array.isArray(course)}`);
+      // Output: 21,Amit,45000.0,[JavaScript,React]
+      //course variable will be assigned the remaining elements of the array after the first three elements have been assigned to age, name, and salary. The rest parameter syntax allows us to capture the remaining elements of an array into a new array.
+    </script>
+  </head>
+  <body></body>
+</html>
