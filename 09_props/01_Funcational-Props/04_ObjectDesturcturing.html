@@ -15,15 +15,13 @@ crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js">
 
     </div>
     <script type="text/babel">
-        function Greeting({ who,from})
-        {
-       
+        function Greeting({ who,from}){
        return (
         <h1>Happy New year to {who} from {from}</h1>
        )
       }
         let root = ReactDOM.createRoot(document.querySelector("#root"));
-        root.render(<Greeting who="Ashwini" from="Anisha" />);
+        root.render(<Greeting who="Ashwini" from="xyz" />);
 
     </script>
 </body>
