@@ -22,8 +22,13 @@ crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js">
         }
       }
     
-      let root = ReactDOM.createRoot(document.querySelector("#root"));
-      root.render(<App />);
+    //React18  
+    let root = ReactDOM.createRoot(document.querySelector("#root"));
+    root.render(<App />);
+  //  ReactDOM.createRoot(document.querySelector("#root")).render(<App />);
+      
+    //React17-->ReactDOM.render(<App/>,document.querySelector("#root"));
+
     </script>
        
      
