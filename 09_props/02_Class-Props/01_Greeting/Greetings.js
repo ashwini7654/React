@@ -1,10 +1,11 @@
 class Greetings extends React.Component {
   render() {
-    this.props = {who:"everyone", job: "Developer", company: "Google" };
+    this.props = {who:"everyone", job: "Developer", company: "Google",from:this.props.from};
     // Ye normal object assignment hai.
     return (
       <h1>
-        Happy New Year To {this.props.who} From {this.props.company}
+        Happy New Year To {this.props.who} From {this.props.company} & {this.props.from}
+        
       </h1>
     );
   }

@@ -1,6 +1,7 @@
 class App extends React.Component {
     render() {
-    return( <Student
+    return( 
+    <Student
       name="Ashwini"
       age={20} 
       subjects={["Phy", "Math", "Chem"]} 
