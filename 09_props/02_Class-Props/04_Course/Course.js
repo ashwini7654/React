@@ -5,11 +5,8 @@ class Course extends React.Component {
     Titles.forEach((t)=>{
       arr.push(<li>{t}</li>);
     })
-  
- 
       return (
-       <div> 
-        
+       <div>   
         <p>Course Name:{Course_Name}</p>
         <div> 
           {/* yaha pr div isliye lga h kyu ki ul ek singleton tag h toh koi para type tag ke andar nhi ayega */}
