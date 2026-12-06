@@ -1,10 +1,8 @@
 class Course extends React.Component {
     render() {
     let {Course_Name,Titles}=this.props;
-    let arr=[];
      return (
-       <div> 
-        
+       <div>     
         <p>Course Name:{Course_Name}</p>
         <div> 
           Titles:
@@ -13,7 +11,6 @@ class Course extends React.Component {
               <li>{x}</li>
             )}
           </ul>
-            
             </div>
       
         </div>
