@@ -6,7 +6,7 @@ class App extends React.Component {
           <Student
             name="Varun"
             age={24}
-            subjects={["Phy", "Chem", "Maths"]}
+            subjects={["Phy", "Chem", "Maths", "Bio"]}
             marks={[50, 60, 70]}
           />
         </div>

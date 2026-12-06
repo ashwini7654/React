@@ -2,8 +2,12 @@ class Student extends React.Component {
     render() {
       let { name, age, subjects, marks } = this.props;
       let total = 0;
-      marks.forEach((m) => {
+     let marksShow=marks.map((m) => {
         total += m;
+        return <li>{m}</li>;
+      });
+      let sub=subjects.map((s) => {
+        return <li>{s}</li>;
       });
       return (
         <div>
@@ -12,17 +16,13 @@ class Student extends React.Component {
           <div>
             Subjects:
             <ul>
-              {subjects.map((s) => (
-                <li>{s}</li>
-              ))}
+              {sub}
             </ul>
           </div>
           <div>
             Marks:
             <ul>
-              {marks.map((m) => (
-                <li>{m}</li>
-              ))}
+              {marksShow}
             </ul>
           </div>
           <p>
