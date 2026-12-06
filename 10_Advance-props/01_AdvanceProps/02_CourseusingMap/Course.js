@@ -1,7 +1,7 @@
 class Course extends React.Component {
     render() {
     let {Course_Name,Titles}=this.props;
-    let arr=   <ul>
+    let arr=<ul>
     {Titles.map((x)=>
       <li>{x}</li>
     )}
