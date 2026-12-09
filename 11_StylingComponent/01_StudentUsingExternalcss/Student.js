@@ -1,21 +1,22 @@
 class Student extends React.Component {
-    render() {
-      let { name, age, subjects, marks } = this.props;
-     let arr=[];
-     let total=0;
-     arr=marks.map((m)=>{
-      total=+marks;
-      return<li>{m}</li>
-     });
-      return (
+  render() {
+    let { name, age, subjects, marks } = this.props;
+    let total = 0;
+    let arr = marks.map((m, index) => {
+      total += m;
+      return <li key={index}>{m}</li>;
+    });
+
+    return (
+      <div className="Student">
         <div>
           <p>Name:{name}</p>
           <p>{name}'s Age:{age}</p>
           <div>
             Subjects:
             <ul>
-              {subjects.map((s) => (
-                <li>{s}</li>
+              {subjects.map((s, index) => (
+                <li key={index}>{s}</li>
               ))}
             </ul>
           </div>
@@ -30,7 +31,8 @@ class Student extends React.Component {
             Result: <strong>{total >= 150 ? "Pass" : "Fail"}</strong>
           </p>
         </div>
-      );
-    }
+      </div>
+    );
   }
+}
   
